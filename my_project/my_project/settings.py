@@ -38,7 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'administration',
+    'my_project1.apps.AdministrationConfig',
     'rest_framework',
 ]
 

@@ -23,7 +23,7 @@ from django.views.generic import RedirectView
 urlpatterns = [
     path('', RedirectView.as_view(url='/admin/', permanent=False)),
     path('admin/', admin.site.urls),
-    path('api/', include('administration.urls')),
+    path('api/', include('my_project1.urls')),
 ]
 
 if settings.DEBUG:
